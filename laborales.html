@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Referencias</title>
+
+<style>
+body {
+  background-image: url("fondo.jpeg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  font-family: Arial;
+  text-align: center;
+  margin: 0;
+  color: white;
+}
+
+.navbar {
+  background-color: brown;
+  padding: 10px;
+}
+
+.menu-toggle {
+  display: none;
+  font-size: 28px;
+  background: none;
+  border: none;
+  color: white;
+}
+
+.nav-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.nav-links li {
+  margin: 5px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.nav-links a:hover {
+  color: yellow;
+}
+
+section {
+  margin: 20px;
+  background-color: rgba(0,0,0,0.5);
+  padding: 20px;
+  border-radius: 10px;
+}
+
+audio {
+  margin-top: 20px;
+  width: 300px;
+  max-width: 100%;
+}
+
+@media (max-width: 768px) {
+
+  .menu-toggle {
+    display: block;
+    margin: auto;
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  section {
+    margin: 10px;
+  }
+}
+</style>
+
+</head>
+
+<body>
+
+<nav class="navbar">
+  <button class="menu-toggle" id="menu-toggle">☰</button>
+
+  <ul class="nav-links" id="nav-links">
+    <li><a href="index.html">Inicio</a></li>
+    <li><a href="presentacion.html">Presentación</a></li>
+    <li><a href="academico.html">Académico</a></li>
+    <li><a href="laborales.html">Laborales</a></li>
+    <li><a href="hobbies.html">Hobbies</a></li>
+    <li><a href="referencias.html">Referencias</a></li>
+    <li><a href="estilo.html">Contacto</a></li>
+  </ul>
+</nav>
+
+<section>
+  <h1>Referencias Personales</h1>
+
+  <h2>Vivian Samira López Rodas</h2>
+  <h2>Relación: Mamá</h2>
+  <h2>Tel: 4734 0804</h2>
+
+  <br>
+
+  <h2>Ebert Oswaldo Mazariegos Mazariegos</h2>
+  <h2>Relación: Papá</h2>
+  <h2>Tel: 5651 3439</h2>
+
+  <audio controls>
+    <source src="audio2.mp3.mp3" type="audio/mpeg">
+  </audio>
+</section>
+
+<script>
+document.getElementById("menu-toggle").onclick = function () {
+  document.getElementById("nav-links").classList.toggle("active");
+};
+</script>
+
+</body>
+</html>
